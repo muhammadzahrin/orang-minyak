@@ -8,7 +8,9 @@ Premise: a Malay kampung at the edge of an oil palm estate, at night. The power 
 Find 3 fuses for the generator and get the lights back on before Orang Minyak reaches you.
 Keep him a stalker/intruder; leave the folklore's sexual-predation element out.
 
-Open decisions: era (1950s-60s Malaya or modern) · his rule (freezes in the torch beam, or when looked at).
+Decided: modern-day era · keep 320x240 for now · Malay voices recorded by the user and friends ·
+Windows builds shared on itch.io.
+Open: Orang Minyak's rule (user is researching the folklore first) · story and game design (later).
 Language: voice/audio in Malay, on-screen text in English, all text through Godot's translation system.
 
 - Engine: `C:\Users\Zarin Yusri\Downloads\Godot_v4.5.1-stable_win64.exe\Godot_v4.5.1-stable_win64.exe`
@@ -36,7 +38,7 @@ Done: 0.1.0 walk around · 0.1.1 web export · 0.1.2 renamed to The Oiled Man / 
 
 Core (a finished, story-telling game):
 - 0.2.0 kampung at night: oil palms in rows (`tree.tscn` → `palm.tscn`, `forest.gd` → `estate.gd`),
-  laterite ground, 1-2 stilt houses, darkness + torch
+  laterite ground, 1-2 modern kampung houses, darkness + torch
 - 0.3.0 fuses for the generator at the balai raya · localization set-up (tr() keys, English CSV)
 - 0.4.0 Orang Minyak: glossy black figure, gleams in the torch beam
 - 0.5.0 sound (crickets, frogs, wet footsteps, dripping) + escape: lights come back on
