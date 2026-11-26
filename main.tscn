@@ -12,7 +12,7 @@ ambient_light_color = Color(0.5, 0.52, 0.56, 1)
 ambient_light_energy = 0.6
 fog_enabled = true
 fog_light_color = Color(0.2, 0.22, 0.25, 1)
-fog_density = 0.08
+fog_density = 0.04
 
 [sub_resource type="StandardMaterial3D" id="ground_mat"]
 albedo_color = Color(0.22, 0.26, 0.18, 1)

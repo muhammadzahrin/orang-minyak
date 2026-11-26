@@ -13,11 +13,12 @@ Language: voice/audio in Malay, on-screen text in English, all text through Godo
 
 - Engine: `C:\Users\Zarin Yusri\Downloads\Godot_v4.5.1-stable_win64.exe\Godot_v4.5.1-stable_win64.exe`
   (call the main exe; the `_console` wrapper fails because the folder name ends in `.exe`).
-- Renderer: GL Compatibility only, so the web export works.
-- Look: rendered at 320x240 and scaled up (`display/window/stretch/mode="viewport"`).
-- Web build target: GitHub Pages, single-threaded web export. Live at https://muhammadzahrin.github.io/orang-minyak/
-- Deploy: export the "Web" preset to `build/web/` (keep `build/.gdignore`), then commit and push `build/web`
-  (its own git repo) to the `gh-pages` branch of github.com/muhammadzahrin/orang-minyak.
+- Renderer: Forward+ (since 0.1.3), for modern lighting (volumetric fog, shadows) on PS1-style models.
+  No web build any more; the GitHub Pages link is frozen at 0.1.2.
+- Look: low-poly models and low-res textures, modern lighting. Rendered at 320x240 and scaled up
+  (`display/window/stretch/mode="viewport"`); may move to 640x480 once the lighting is in.
+- Build: export the "Windows Desktop" preset to `build/windows/TheOiledMan.exe` (one file, data embedded).
+  Keep `build/.gdignore` so the editor doesn't import build output.
 - GitHub CLI: portable copy at `tools/gh/x/bin/gh.exe` (git-ignored), signed in as muhammadzahrin.
   Git's credential helper points at that path; after moving the folder, run `gh auth setup-git` again.
 
@@ -30,7 +31,8 @@ Language: voice/audio in Malay, on-screen text in English, all text through Godo
 
 ## Steps
 
-Done: 0.1.0 walk around · 0.1.1 web export · 0.1.2 renamed to The Oiled Man / orang-minyak.
+Done: 0.1.0 walk around · 0.1.1 web export · 0.1.2 renamed to The Oiled Man / orang-minyak ·
+0.1.3 Forward+ renderer, Windows build (fog density retuned 0.08 → 0.04: Forward+ fog is thicker).
 
 Core (a finished, story-telling game):
 - 0.2.0 kampung at night: oil palms in rows (`tree.tscn` → `palm.tscn`, `forest.gd` → `estate.gd`),
