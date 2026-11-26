@@ -3,8 +3,8 @@ config_version=5
 
 [application]
 
-config/name="Clearing"
-config/version="0.1.1"
+config/name="The Oiled Man"
+config/version="0.1.2"
 run/main_scene="res://main.tscn"
 config/features=PackedStringArray("4.5", "GL Compatibility")
 
